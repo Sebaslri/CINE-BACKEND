@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "CINE.UTILITIES/1.0.0": {
+        "runtime": {
+          "CINE.UTILITIES.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "CINE.UTILITIES/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

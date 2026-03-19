@@ -1,0 +1,17 @@
+C:\Users\ariel\OneDrive\Desktop\BACKEND\CINE\CINE.INFRAESTRUCTURE\bin\Debug\net8.0\CINE.INFRAESTRUCTURE.deps.json
+C:\Users\ariel\OneDrive\Desktop\BACKEND\CINE\CINE.INFRAESTRUCTURE\bin\Debug\net8.0\CINE.INFRAESTRUCTURE.dll
+C:\Users\ariel\OneDrive\Desktop\BACKEND\CINE\CINE.INFRAESTRUCTURE\bin\Debug\net8.0\CINE.INFRAESTRUCTURE.pdb
+C:\Users\ariel\OneDrive\Desktop\BACKEND\CINE\CINE.INFRAESTRUCTURE\bin\Debug\net8.0\CINE.DOMAIN.dll
+C:\Users\ariel\OneDrive\Desktop\BACKEND\CINE\CINE.INFRAESTRUCTURE\bin\Debug\net8.0\CINE.UTILITIES.dll
+C:\Users\ariel\OneDrive\Desktop\BACKEND\CINE\CINE.INFRAESTRUCTURE\bin\Debug\net8.0\CINE.DOMAIN.pdb
+C:\Users\ariel\OneDrive\Desktop\BACKEND\CINE\CINE.INFRAESTRUCTURE\bin\Debug\net8.0\CINE.UTILITIES.pdb
+C:\Users\ariel\OneDrive\Desktop\BACKEND\CINE\CINE.INFRAESTRUCTURE\obj\Debug\net8.0\CINE.INFRAESTRUCTURE.csproj.AssemblyReference.cache
+C:\Users\ariel\OneDrive\Desktop\BACKEND\CINE\CINE.INFRAESTRUCTURE\obj\Debug\net8.0\CINE.INFRAESTRUCTURE.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ariel\OneDrive\Desktop\BACKEND\CINE\CINE.INFRAESTRUCTURE\obj\Debug\net8.0\CINE.INFRAESTRUCTURE.AssemblyInfoInputs.cache
+C:\Users\ariel\OneDrive\Desktop\BACKEND\CINE\CINE.INFRAESTRUCTURE\obj\Debug\net8.0\CINE.INFRAESTRUCTURE.AssemblyInfo.cs
+C:\Users\ariel\OneDrive\Desktop\BACKEND\CINE\CINE.INFRAESTRUCTURE\obj\Debug\net8.0\CINE.INFRAESTRUCTURE.csproj.CoreCompileInputs.cache
+C:\Users\ariel\OneDrive\Desktop\BACKEND\CINE\CINE.INFRAESTRUCTURE\obj\Debug\net8.0\CINE.INF.094030B7.Up2Date
+C:\Users\ariel\OneDrive\Desktop\BACKEND\CINE\CINE.INFRAESTRUCTURE\obj\Debug\net8.0\CINE.INFRAESTRUCTURE.dll
+C:\Users\ariel\OneDrive\Desktop\BACKEND\CINE\CINE.INFRAESTRUCTURE\obj\Debug\net8.0\refint\CINE.INFRAESTRUCTURE.dll
+C:\Users\ariel\OneDrive\Desktop\BACKEND\CINE\CINE.INFRAESTRUCTURE\obj\Debug\net8.0\CINE.INFRAESTRUCTURE.pdb
+C:\Users\ariel\OneDrive\Desktop\BACKEND\CINE\CINE.INFRAESTRUCTURE\obj\Debug\net8.0\ref\CINE.INFRAESTRUCTURE.dll

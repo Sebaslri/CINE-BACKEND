@@ -1,0 +1,14 @@
+C:\Users\ariel\OneDrive\Desktop\BACKEND\CINE\CINE.DOMAIN\bin\Debug\net8.0\CINE.DOMAIN.deps.json
+C:\Users\ariel\OneDrive\Desktop\BACKEND\CINE\CINE.DOMAIN\bin\Debug\net8.0\CINE.DOMAIN.runtimeconfig.json
+C:\Users\ariel\OneDrive\Desktop\BACKEND\CINE\CINE.DOMAIN\bin\Debug\net8.0\CINE.DOMAIN.dll
+C:\Users\ariel\OneDrive\Desktop\BACKEND\CINE\CINE.DOMAIN\bin\Debug\net8.0\CINE.DOMAIN.pdb
+C:\Users\ariel\OneDrive\Desktop\BACKEND\CINE\CINE.DOMAIN\obj\Debug\net8.0\CINE.DOMAIN.csproj.AssemblyReference.cache
+C:\Users\ariel\OneDrive\Desktop\BACKEND\CINE\CINE.DOMAIN\obj\Debug\net8.0\CINE.DOMAIN.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ariel\OneDrive\Desktop\BACKEND\CINE\CINE.DOMAIN\obj\Debug\net8.0\CINE.DOMAIN.AssemblyInfoInputs.cache
+C:\Users\ariel\OneDrive\Desktop\BACKEND\CINE\CINE.DOMAIN\obj\Debug\net8.0\CINE.DOMAIN.AssemblyInfo.cs
+C:\Users\ariel\OneDrive\Desktop\BACKEND\CINE\CINE.DOMAIN\obj\Debug\net8.0\CINE.DOMAIN.csproj.CoreCompileInputs.cache
+C:\Users\ariel\OneDrive\Desktop\BACKEND\CINE\CINE.DOMAIN\obj\Debug\net8.0\CINE.DOMAIN.dll
+C:\Users\ariel\OneDrive\Desktop\BACKEND\CINE\CINE.DOMAIN\obj\Debug\net8.0\refint\CINE.DOMAIN.dll
+C:\Users\ariel\OneDrive\Desktop\BACKEND\CINE\CINE.DOMAIN\obj\Debug\net8.0\CINE.DOMAIN.pdb
+C:\Users\ariel\OneDrive\Desktop\BACKEND\CINE\CINE.DOMAIN\obj\Debug\net8.0\CINE.DOMAIN.genruntimeconfig.cache
+C:\Users\ariel\OneDrive\Desktop\BACKEND\CINE\CINE.DOMAIN\obj\Debug\net8.0\ref\CINE.DOMAIN.dll
